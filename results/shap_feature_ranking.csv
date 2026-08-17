@@ -1,0 +1,14 @@
+feature,readable_name,mean_abs_shap
+cp,Chest Pain Type,0.10757620745315286
+thal,Thalassemia,0.08394451898431646
+ca,Major Vessels,0.07337474816722875
+oldpeak,ST Depression,0.05360109598938305
+exang,Exercise Angina,0.051286713590420654
+thalach,Max Heart Rate,0.050465354245057666
+slope,ST Slope,0.044543212723755256
+sex,Sex,0.028336992286352752
+age,Age,0.023032648903491004
+chol,Cholesterol,0.020791187080455437
+restecg,Resting ECG,0.010522605752130704
+trestbps,Resting BP,0.006857635005218472
+fbs,Fasting Blood Sugar,0.0014926305119192286

@@ -1,0 +1,30 @@
+ERROR ANALYSIS - Random Forest Model
+============================================================
+
+Total test cases: 61
+Misclassified: 11 (18.0%)
+
+False Negatives (missed disease, HIGH RISK error): 1
+ age  sex  cp  thalach  oldpeak  ca  predicted_proba
+  53    1   0      111      0.0   0         0.366462
+
+False Positives (predicted disease but healthy): 10
+ age  sex  cp  thalach  oldpeak  ca  predicted_proba
+  60    1   2      155      3.0   0         0.652343
+  50    1   2      163      0.6   1         0.613667
+  59    1   3      159      0.2   0         0.614355
+  49    1   2      126      0.8   3         0.725743
+  57    0   1      174      0.0   1         0.751081
+  44    1   0      153      0.0   1         0.516228
+  52    1   0      156      1.0   0         0.526424
+  67    1   0       71      1.0   0         0.500172
+  67    1   2      150      0.8   0         0.665228
+  59    1   3      162      0.8   2         0.739665
+
+
+CLINICAL NOTE:
+False negatives are the more dangerous error type in healthcare
+screening (a sick patient told they are healthy). The model's
+recall of 0.97 on the disease class means it misses very few
+actual disease cases, at the cost of some false alarms (lower
+precision) -- an appropriate tradeoff for a screening tool.
